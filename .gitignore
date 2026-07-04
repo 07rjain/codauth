@@ -1,0 +1,9 @@
+bin/
+.gocache/
+.gomodcache/
+.tmp-codex/
+codex-auth-tui
+codex-auth-tui.exe
+*.test
+*.out
+.DS_Store
